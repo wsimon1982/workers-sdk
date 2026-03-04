@@ -1,5 +1,13 @@
 # @cloudflare/local-explorer-ui
 
+## 0.7.0
+
+### Minor Changes
+
+- [#12453](https://github.com/cloudflare/workers-sdk/pull/12453) [`9764ea0`](https://github.com/cloudflare/workers-sdk/commit/9764ea09e0e106e96a403db8e99d41ad3f00ef98) Thanks [@NuroDev](https://github.com/NuroDev)! - Add initial data studio with D1 and Durable Objects support
+
+  Adds a data studio interface to the local explorer UI, allowing you to browse and interact with D1 databases and Durable Objects during local development. The studio provides table browsing, query execution, and data editing capabilities.
+
 ## 0.6.0
 
 ### Minor Changes

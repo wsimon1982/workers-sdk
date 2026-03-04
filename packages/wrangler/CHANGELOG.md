@@ -1,5 +1,13 @@
 # wrangler
 
+## 4.70.1
+
+### Patch Changes
+
+- Updated dependencies [[`5cc8fcf`](https://github.com/cloudflare/workers-sdk/commit/5cc8fcfdeaf521c33de7df86c011f7059d3d93da)]:
+  - @cloudflare/unenv-preset@2.15.0
+  - miniflare@4.20260301.1
+
 ## 4.70.0
 
 ### Minor Changes

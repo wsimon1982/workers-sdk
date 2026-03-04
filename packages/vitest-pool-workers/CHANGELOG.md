@@ -1,5 +1,13 @@
 # @cloudflare/vitest-pool-workers
 
+## 0.12.20
+
+### Patch Changes
+
+- Updated dependencies []:
+  - miniflare@4.20260301.1
+  - wrangler@4.70.1
+
 ## 0.12.19
 
 ### Patch Changes
